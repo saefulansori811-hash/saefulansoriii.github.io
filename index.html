@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Pribadi — Web Pribadi</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 antialiased">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-white/85 dark:bg-slate-950/85 border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#beranda" class="font-bold text-lg tracking-tight text-slate-900 dark:text-white flex items-center gap-2">
+        <span class="w-8 h-8 rounded-lg bg-indigo-600 text-white flex items-center justify-center text-sm font-bold">WP</span>
+        <span>Web Pribadi</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#tentang" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Tentang</a>
+        <a href="#keahlian" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Keahlian</a>
+        <a href="#proyek" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Proyek</a>
+        <a href="#kontak" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Kontak</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="theme-toggle" type="button" aria-label="Ganti tema" class="p-2 rounded-lg border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+          <svg id="icon-sun" class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg id="icon-moon" class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Buka menu" class="md:hidden p-2 rounded-lg border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-3 space-y-2 text-sm font-medium">
+      <a href="#tentang" class="mobile-nav-link block py-2 text-slate-700 dark:text-slate-300 hover:text-indigo-600">Tentang</a>
+      <a href="#keahlian" class="mobile-nav-link block py-2 text-slate-700 dark:text-slate-300 hover:text-indigo-600">Keahlian</a>
+      <a href="#proyek" class="mobile-nav-link block py-2 text-slate-700 dark:text-slate-300 hover:text-indigo-600">Proyek</a>
+      <a href="#kontak" class="mobile-nav-link block py-2 text-slate-700 dark:text-slate-300 hover:text-indigo-600">Kontak</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="beranda" class="max-w-5xl mx-auto px-4 sm:px-6 py-16 sm:py-24">
+      <div class="flex flex-col md:flex-row items-center gap-10">
+        <div class="w-28 h-28 sm:w-36 sm:h-36 rounded-2xl bg-gradient-to-br from-indigo-500 to-violet-600 flex items-center justify-center text-white shadow-lg shrink-0">
+          <svg class="w-14 h-14 sm:w-16 sm:h-16" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z"></path>
+          </svg>
+        </div>
+
+        <div class="text-center md:text-left space-y-4">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-indigo-50 text-indigo-700 dark:bg-indigo-950/60 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">
+            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            Siap untuk Kolaborasi
+          </span>
+          <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-slate-900 dark:text-white">
+            Halo, saya <span class="text-indigo-600 dark:text-indigo-400">Nama Anda</span>
+          </h1>
+          <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-2xl leading-relaxed">
+            Profesi atau peran utama Anda (misalnya: Web Developer, Desainer UI/UX, atau Penulis). Ringkasan singkat tentang fokus karya dan hal yang sedang Anda bangun.
+          </p>
+          <div class="flex flex-wrap items-center justify-center md:justify-start gap-3 pt-2">
+            <a href="#proyek" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold shadow-sm transition-colors">
+              Lihat Proyek
+            </a>
+            <a href="#kontak" class="px-5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 text-sm font-semibold transition-colors">
+              Hubungi Saya
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang Saya -->
+    <section id="tentang" class="max-w-5xl mx-auto px-4 sm:px-6 py-12 border-t border-slate-200 dark:border-slate-800">
+      <div class="grid md:grid-cols-3 gap-8 items-start">
+        <div>
+          <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Tentang Saya</h2>
+          <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Latar belakang &amp; fokus kerja</p>
+        </div>
+        <div class="md:col-span-2 space-y-4 text-slate-600 dark:text-slate-300 leading-relaxed">
+          <p>
+            Tuliskan cerita singkat mengenai diri Anda, pengalaman, serta minat utama Anda di bidang teknologi, desain, atau bidang lain yang Anda tekuni.
+          </p>
+          <p>
+            Template HTML ini dirancang dalam satu file mandiri (<code class="px-1.5 py-0.5 rounded bg-slate-200/70 dark:bg-slate-800 text-xs font-mono">index.html</code>) sehingga dapat langsung diunggah ke repositori GitHub dan dipublikasikan melalui GitHub Pages.
+          </p>
+          <div class="grid sm:grid-cols-3 gap-4 pt-4">
+            <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <div class="text-xs text-slate-500 dark:text-slate-400">Fokus Utama</div>
+              <div class="font-semibold text-slate-900 dark:text-white mt-1">Pengembangan Web</div>
+            </div>
+            <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <div class="text-xs text-slate-500 dark:text-slate-400">Lokasi</div>
+              <div class="font-semibold text-slate-900 dark:text-white mt-1">Kota, Negara</div>
+            </div>
+            <div class="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+              <div class="text-xs text-slate-500 dark:text-slate-400">Status</div>
+              <div class="font-semibold text-slate-900 dark:text-white mt-1">Terbuka untuk Proyek</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Keahlian -->
+    <section id="keahlian" class="max-w-5xl mx-auto px-4 sm:px-6 py-12 border-t border-slate-200 dark:border-slate-800">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+        <div>
+          <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Keahlian</h2>
+          <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Alat dan teknologi yang sering digunakan</p>
+        </div>
+      </div>
+      <div id="skills-grid" class="flex flex-wrap gap-2.5"></div>
+    </section>
+
+    <!-- Proyek -->
+    <section id="proyek" class="max-w-5xl mx-auto px-4 sm:px-6 py-12 border-t border-slate-200 dark:border-slate-800">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+        <div>
+          <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Proyek Pilihan</h2>
+          <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Klik kartu untuk melihat detail proyek</p>
+        </div>
+        <div id="filter-buttons" class="flex flex-wrap gap-2">
+          <button type="button" data-filter="Semua" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 text-white transition-colors">Semua</button>
+          <button type="button" data-filter="Web" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Web</button>
+          <button type="button" data-filter="Desain" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Desain</button>
+          <button type="button" data-filter="Alat" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">Alat</button>
+        </div>
+      </div>
+
+      <div id="projects-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="max-w-5xl mx-auto px-4 sm:px-6 py-12 border-t border-slate-200 dark:border-slate-800">
+      <div class="grid md:grid-cols-2 gap-10">
+        <div class="space-y-4">
+          <h2 class="text-2xl font-bold text-slate-900 dark:text-white">Kontak</h2>
+          <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+            Ingin berdiskusi, berkolaborasi, atau sekadar menyapa? Kirimkan pesan melalui formulir di samping atau tautan di bawah ini.
+          </p>
+          <div class="space-y-3 pt-2 text-sm">
+            <div class="flex items-center gap-3 text-slate-700 dark:text-slate-300">
+              <span class="w-9 h-9 rounded-lg bg-slate-200/70 dark:bg-slate-800 flex items-center justify-center font-semibold text-indigo-600 dark:text-indigo-400">@</span>
+              <span>email@domainanda.com</span>
+            </div>
+            <div class="flex items-center gap-3 text-slate-700 dark:text-slate-300">
+              <span class="w-9 h-9 rounded-lg bg-slate-200/70 dark:bg-slate-800 flex items-center justify-center font-semibold text-indigo-600 dark:text-indigo-400">GH</span>
+              <span>github.com/username-anda</span>
+            </div>
+          </div>
+        </div>
+
+        <form id="contact-form" class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4 shadow-sm">
+          <div>
+            <label for="sender-name" class="block text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400 mb-1.5">Nama</label>
+            <input id="sender-name" type="text" required placeholder="Nama lengkap Anda" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+          <div>
+            <label for="sender-email" class="block text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400 mb-1.5">Email</label>
+            <input id="sender-email" type="email" required placeholder="nama@email.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+          <div>
+            <label for="sender-message" class="block text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400 mb-1.5">Pesan</label>
+            <textarea id="sender-message" rows="3" required placeholder="Tulis pesan Anda..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+          </div>
+          <button type="submit" class="w-full py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold transition-colors">
+            Kirim Pesan
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-8 text-center text-xs text-slate-500 dark:text-slate-400">
+    <p>&copy; <span id="year-now"></span> Web Pribadi. Dihosting dengan GitHub Pages.</p>
+  </footer>
+
+  <!-- Modal Detail Proyek -->
+  <div id="project-modal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-lg w-full p-6 space-y-4 shadow-xl">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span id="modal-category" class="inline-block px-2.5 py-0.5 rounded-full text-xs font-medium bg-indigo-50 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300"></span>
+          <h3 id="modal-title" class="text-xl font-bold text-slate-900 dark:text-white mt-2"></h3>
+        </div>
+        <button id="modal-close" type="button" aria-label="Tutup" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <p id="modal-desc" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed"></p>
+      <div id="modal-tags" class="flex flex-wrap gap-2"></div>
+      <div class="pt-2 flex justify-end">
+        <button id="modal-ok" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold transition-colors">
+          Tutup
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 px-4 py-3 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-sm font-medium shadow-lg">
+    Pesan berhasil disiapkan!
+  </div>
+
+  <script>
+    const skills = [
+      'HTML5', 'CSS3', 'Tailwind CSS', 'JavaScript', 'Git & GitHub', 'Desain Responsif', 'UI/UX', 'Aksesibilitas'
+    ];
+
+    const projects = [
+      {
+        id: 1,
+        title: 'Halaman Profil Minimalis',
+        category: 'Web',
+        summary: 'Situs statis ringan dengan mode gelap dan tata letak responsif.',
+        detail: 'Dibangun menggunakan HTML5 dan Tailwind CSS dalam satu berkas agar mudah dikelola dan langsung aktif di GitHub Pages.',
+        tags: ['HTML5', 'Tailwind CSS', 'GitHub Pages']
+      },
+      {
+        id: 2,
+        title: 'Sistem Desain Komponen',
+        category: 'Desain',
+        summary: 'Kumpulan komponen antarmuka yang konsisten untuk aplikasi web.',
+        detail: 'Mencakup palet warna, tipografi, tombol, kartu, dan dialog yang dirancang agar tetap terbaca baik di layar ponsel maupun desktop.',
+        tags: ['UI/UX', 'Tipografi', 'Komponen']
+      },
+      {
+        id: 3,
+        title: 'Catatan & Utilitas Harian',
+        category: 'Alat',
+        summary: 'Alat bantu produktivitas berbasis peramban tanpa backend.',
+        detail: 'Aplikasi web ringan yang berjalan sepenuhnya di sisi klien dengan penyimpanan lokal peramban sehingga cepat diakses.',
+        tags: ['JavaScript', 'LocalStorage', 'SPA']
+      }
+    ];
+
+    let activeCategory = 'Semua';
+
+    function renderSkills() {
+      const container = document.getElementById('skills-grid');
+      container.innerHTML = skills
+        .map(s => `<span class="px-3.5 py-1.5 rounded-xl text-sm font-medium bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200">${s}</span>`)
+        .join('');
+    }
+
+    function renderProjects() {
+      const container = document.getElementById('projects-grid');
+      const filtered = activeCategory === 'Semua'
+        ? projects
+        : projects.filter(p => p.category === activeCategory);
+
+      container.innerHTML = filtered
+        .map(p => `
+          <article data-id="${p.id}" class="project-card cursor-pointer group p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-500 transition-all shadow-sm flex flex-col justify-between gap-4">
+            <div class="space-y-2.5">
+              <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-medium bg-indigo-50 text-indigo-700 dark:bg-indigo-950/70 dark:text-indigo-300">${p.category}</span>
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors">${p.title}</h3>
+              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${p.summary}</p>
+            </div>
+            <div class="flex flex-wrap gap-1.5 pt-2">
+              ${p.tags.map(t => `<span class="px-2 py-0.5 rounded-md text-xs bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${t}</span>`).join('')}
+            </div>
+          </article>
+        `)
+        .join('');
+
+      container.querySelectorAll('.project-card').forEach(card => {
+        card.addEventListener('click', () => {
+          const id = Number(card.getAttribute('data-id'));
+          const item = projects.find(p => p.id === id);
+          if (item) openModal(item);
+        });
+      });
+    }
+
+    function openModal(project) {
+      document.getElementById('modal-category').textContent = project.category;
+      document.getElementById('modal-title').textContent = project.title;
+      document.getElementById('modal-desc').textContent = project.detail;
+      document.getElementById('modal-tags').innerHTML = project.tags
+        .map(t => `<span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">${t}</span>`)
+        .join('');
+      document.getElementById('project-modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('project-modal').classList.add('hidden');
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.remove('hidden');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 3000);
+    }
+
+    function initTheme() {
+      let saved = null;
+      try {
+        saved = localStorage.getItem('wp-theme');
+      } catch (e) {
+        saved = null;
+      }
+      if (saved === 'dark') {
+        document.documentElement.classList.add('dark');
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      initTheme();
+      document.getElementById('year-now').textContent = String(new Date().getFullYear());
+      renderSkills();
+      renderProjects();
+
+      document.getElementById('theme-toggle').addEventListener('click', () => {
+        const isDark = document.documentElement.classList.toggle('dark');
+        try {
+          localStorage.setItem('wp-theme', isDark ? 'dark' : 'light');
+        } catch (e) {
+          // Abaikan jika penyimpanan lokal dibatasi
+        }
+      });
+
+      const mobileMenu = document.getElementById('mobile-menu');
+      document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+      });
+
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeCategory = btn.getAttribute('data-filter') || 'Semua';
+          document.querySelectorAll('.filter-btn').forEach(b => {
+            const active = b === btn;
+            b.className = active
+              ? 'filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 text-white transition-colors'
+              : 'filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors';
+          });
+          renderProjects();
+        });
+      });
+
+      document.getElementById('modal-close').addEventListener('click', closeModal);
+      document.getElementById('modal-ok').addEventListener('click', closeModal);
+      document.getElementById('project-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'project-modal') closeModal();
+      });
+
+      document.getElementById('contact-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('sender-name').value.trim();
+        showToast(`Terima kasih, ${name || 'pengunjung'}! Pesan Anda siap diteruskan.`);
+        e.target.reset();
+      });
+    });
+  </script>
+</body>
+</html>
